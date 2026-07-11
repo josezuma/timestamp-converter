@@ -1,7 +1,10 @@
 # FAQ
 
 ## What is timestamp-converter?
-Unix timestamp converter
+Timestamp Converter
 
 ## Dependencies?
 Python stdlib only.
+
+## Author
+Jose Zuma

@@ -1,3 +1,3 @@
 # timestamp-converter
 
-Unix timestamp converter
+Timestamp Converter
